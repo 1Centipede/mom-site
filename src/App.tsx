@@ -8,7 +8,7 @@ import { LanguageSwitcher } from "./components/LanguageSwitcher";
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-[#faf7f2] relative">
+    <div className="min-h-screen bg-[#faf7f2] relative flex flex-col">
       <Header />
       <LanguageSwitcher />
       <Hero />
@@ -16,6 +16,11 @@ export default function App() {
       <Portfolio />
       <About />
       <Contact />
+
+      {/* Footer */}
+      <footer className="text-center text-xs text-black opacity-80 py-6">
+       © 1Centipede {new Date().getFullYear()}
+      </footer>
     </div>
   );
 }
